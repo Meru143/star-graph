@@ -1,24 +1,24 @@
 graph TD
   subgraph security ["Security"]
-    braedonsaunders_codeflow["braedonsaunders/codeflow"]:::repo
-    nealbridges_VulnHunter["nealbridges/VulnHunter"]:::repo
-    NVIDIA_SkillSpector["NVIDIA/SkillSpector"]:::repo
-    blacklanternsecurity_bbot["blacklanternsecurity/bbot"]:::repo
-    vulnerability_scanning["vulnerability-scanning"]:::topic
-    trufflesecurity_trufflehog["trufflesecurity/trufflehog"]:::repo
+    vercel_labs_deepsec["vercel-labs/deepsec"]:::repo
     security_scanning["security-scanning"]:::topic
+    NVIDIA_SkillSpector["NVIDIA/SkillSpector"]:::repo
+    openai_codex_security["openai/codex-security"]:::repo
+    aquasecurity_trivy["aquasecurity/trivy"]:::repo
+    nealbridges_VulnHunter["nealbridges/VulnHunter"]:::repo
+    vulnerability_scanning["vulnerability-scanning"]:::topic
+    compliance["compliance"]:::use_case
+    1N3_Sn1per["1N3/Sn1per"]:::repo
     betterleaks_betterleaks["betterleaks/betterleaks"]:::repo
+    docusealco_docuseal["docusealco/docuseal"]:::repo
     affaan_m_ECC["affaan-m/ECC"]:::repo
     sast["sast"]:::topic
-    data_privacy_stack_presidio["data-privacy-stack/presidio"]:::repo
-    projectdiscovery_nuclei["projectdiscovery/nuclei"]:::repo
     secrets_management["secrets-management"]:::topic
-    docusealco_docuseal["docusealco/docuseal"]:::repo
-    vercel_labs_deepsec["vercel-labs/deepsec"]:::repo
-    aquasecurity_trivy["aquasecurity/trivy"]:::repo
-    1N3_Sn1per["1N3/Sn1per"]:::repo
-    openai_codex_security["openai/codex-security"]:::repo
-    compliance["compliance"]:::use_case
+    trufflesecurity_trufflehog["trufflesecurity/trufflehog"]:::repo
+    projectdiscovery_nuclei["projectdiscovery/nuclei"]:::repo
+    braedonsaunders_codeflow["braedonsaunders/codeflow"]:::repo
+    data_privacy_stack_presidio["data-privacy-stack/presidio"]:::repo
+    blacklanternsecurity_bbot["blacklanternsecurity/bbot"]:::repo
   end
   nealbridges_VulnHunter --> sast
   sast --> betterleaks_betterleaks

@@ -1,49 +1,52 @@
 graph TD
   subgraph web_scraping ["Web Scraping"]
-    ScrapeGraphAI_Scrapegraph_ai["ScrapeGraphAI/Scrapegraph-ai"]:::repo
-    citrolabs_ego_lite["citrolabs/ego-lite"]:::repo
-    alumnium_hq_alumnium["alumnium-hq/alumnium"]:::repo
-    alibaba_page_agent["alibaba/page-agent"]:::repo
-    browser_use_browser_use["browser-use/browser-use"]:::repo
-    puppeteer["puppeteer"]:::topic
-    crawler["crawler"]:::topic
-    browser_automation["browser-automation"]:::topic
-    WebBreacher_WhatsMyName["WebBreacher/WhatsMyName"]:::repo
-    n8n_io_nod["n8n-io/nod"]:::repo
-    blacklanternsecurity_bbot["blacklanternsecurity/bbot"]:::repo
-    playwright["playwright"]:::topic
-    scraperai_scraperai["scraperai/scraperai"]:::repo
-    Panniantong_Agent_Reach["Panniantong/Agent-Reach"]:::repo
-    browser_use_browser_harness["browser-use/browser-harness"]:::repo
-    agentrhq_webcmd["agentrhq/webcmd"]:::repo
-    e2e_inc_e2e["e2e-inc/e2e"]:::repo
-    MODSetter_SurfSense["MODSetter/SurfSense"]:::repo
-    NopeCHALLC_nopecha_extension["NopeCHALLC/nopecha-extension"]:::repo
-    hyperbrowserai_HyperAgent["hyperbrowserai/HyperAgent"]:::repo
-    miuuyy_codex_chatgpt_web["miuuyy/codex-chatgpt-web"]:::repo
-    AndyTheFactory_newspaper4k["AndyTheFactory/newspaper4k"]:::repo
-    elebumm_RedditVideoMakerBot["elebumm/RedditVideoMakerBot"]:::repo
-    CloakHQ_CloakBrowser["CloakHQ/CloakBrowser"]:::repo
-    web_scraping["web-scraping"]:::topic
-    heygen_com_hyperframes["heygen-com/hyperframes"]:::repo
-    trap_bytes_gourlex["trap-bytes/gourlex"]:::repo
-    OpenBMB_PilotDeck["OpenBMB/PilotDeck"]:::repo
-    h4ckf0r0day_obscura["h4ckf0r0day/obscura"]:::repo
-    fathah_hermes_desktop["fathah/hermes-desktop"]:::repo
-    KnockOutEZ_wigolo["KnockOutEZ/wigolo"]:::repo
-    D4Vinci_Scrapling["D4Vinci/Scrapling"]:::repo
-    CopilotKit_OpenBot["CopilotKit/OpenBot"]:::repo
-    runablehq_mini_browser["runablehq/mini-browser"]:::repo
-    browseros_ai_BrowserOS["browseros-ai/BrowserOS"]:::repo
     lexmount_moli["lexmount/moli"]:::repo
-    bug0inc_qa_agent["bug0inc/qa-agent"]:::repo
+    D4Vinci_Scrapling["D4Vinci/Scrapling"]:::repo
+    AndyTheFactory_newspaper4k["AndyTheFactory/newspaper4k"]:::repo
+    browser_automation["browser-automation"]:::topic
+    e2e_inc_e2e["e2e-inc/e2e"]:::repo
+    firecrawl_firecrawl["firecrawl/firecrawl"]:::repo
+    citrolabs_ego_lite["citrolabs/ego-lite"]:::repo
+    KnockOutEZ_wigolo["KnockOutEZ/wigolo"]:::repo
+    playwright["playwright"]:::topic
+    crawler["crawler"]:::topic
+    fathah_hermes_desktop["fathah/hermes-desktop"]:::repo
+    NopeCHALLC_nopecha_extension["NopeCHALLC/nopecha-extension"]:::repo
     apify_fingerprint_suite["apify/fingerprint-suite"]:::repo
-    dgtlmoon_changedetection_io["dgtlmoon/changedetection.io"]:::repo
-    lightpanda_io_browser["lightpanda-io/browser"]:::repo
     refactoringhq_tolaria["refactoringhq/tolaria"]:::repo
+    OpenBMB_PilotDeck["OpenBMB/PilotDeck"]:::repo
+    browser_use_browser_harness["browser-use/browser-harness"]:::repo
+    CopilotKit_OpenBot["CopilotKit/OpenBot"]:::repo
+    dgtlmoon_changedetection_io["dgtlmoon/changedetection.io"]:::repo
+    CloakHQ_CloakBrowser["CloakHQ/CloakBrowser"]:::repo
+    browseros_ai_BrowserOS["browseros-ai/BrowserOS"]:::repo
+    web_scraping["web-scraping"]:::topic
+    hyperbrowserai_HyperAgent["hyperbrowserai/HyperAgent"]:::repo
+    havenicec_google_qr_sms_helper["havenicec/google-qr-sms-helper"]:::repo
+    WebBreacher_WhatsMyName["WebBreacher/WhatsMyName"]:::repo
+    h4ckf0r0day_obscura["h4ckf0r0day/obscura"]:::repo
+    browser_use_browser_use["browser-use/browser-use"]:::repo
+    MODSetter_SurfSense["MODSetter/SurfSense"]:::repo
+    lightpanda_io_browser["lightpanda-io/browser"]:::repo
+    puppeteer["puppeteer"]:::topic
+    scraperai_scraperai["scraperai/scraperai"]:::repo
+    bug0inc_qa_agent["bug0inc/qa-agent"]:::repo
+    alibaba_page_agent["alibaba/page-agent"]:::repo
+    agentrhq_webcmd["agentrhq/webcmd"]:::repo
+    heygen_com_hyperframes["heygen-com/hyperframes"]:::repo
+    runablehq_mini_browser["runablehq/mini-browser"]:::repo
+    n8n_io_nod["n8n-io/nod"]:::repo
+    elebumm_RedditVideoMakerBot["elebumm/RedditVideoMakerBot"]:::repo
+    miuuyy_codex_chatgpt_web["miuuyy/codex-chatgpt-web"]:::repo
+    ScrapeGraphAI_Scrapegraph_ai["ScrapeGraphAI/Scrapegraph-ai"]:::repo
     sveltejs_svelte["sveltejs/svelte"]:::repo
+    Panniantong_Agent_Reach["Panniantong/Agent-Reach"]:::repo
+    trap_bytes_gourlex["trap-bytes/gourlex"]:::repo
+    alumnium_hq_alumnium["alumnium-hq/alumnium"]:::repo
+    blacklanternsecurity_bbot["blacklanternsecurity/bbot"]:::repo
   end
-  n8n_io_nod --> browser_automation
+  havenicec_google_qr_sms_helper --> browser_automation
+  browser_automation --> n8n_io_nod
   browser_automation --> lightpanda_io_browser
   browser_automation --> lexmount_moli
   browser_automation --> h4ckf0r0day_obscura
@@ -60,6 +63,31 @@ graph TD
   browser_automation --> runablehq_mini_browser
   browser_automation --> apify_fingerprint_suite
   browser_automation --> D4Vinci_Scrapling
+  firecrawl_firecrawl --> crawler
+  firecrawl_firecrawl --> web_scraping
+  crawler --> D4Vinci_Scrapling
+  crawler --> ScrapeGraphAI_Scrapegraph_ai
+  crawler --> AndyTheFactory_newspaper4k
+  crawler --> scraperai_scraperai
+  web_scraping --> lexmount_moli
+  web_scraping --> dgtlmoon_changedetection_io
+  web_scraping --> NopeCHALLC_nopecha_extension
+  web_scraping --> KnockOutEZ_wigolo
+  web_scraping --> MODSetter_SurfSense
+  web_scraping --> CloakHQ_CloakBrowser
+  web_scraping --> D4Vinci_Scrapling
+  web_scraping --> ScrapeGraphAI_Scrapegraph_ai
+  web_scraping --> browser_use_browser_use
+  web_scraping --> WebBreacher_WhatsMyName
+  web_scraping --> Panniantong_Agent_Reach
+  web_scraping --> trap_bytes_gourlex
+  web_scraping --> blacklanternsecurity_bbot
+  web_scraping --> hyperbrowserai_HyperAgent
+  web_scraping --> runablehq_mini_browser
+  web_scraping --> apify_fingerprint_suite
+  web_scraping --> browser_use_browser_harness
+  web_scraping --> AndyTheFactory_newspaper4k
+  web_scraping --> scraperai_scraperai
   lightpanda_io_browser --> playwright
   lightpanda_io_browser --> puppeteer
   playwright --> e2e_inc_e2e
@@ -87,29 +115,6 @@ graph TD
   puppeteer --> CloakHQ_CloakBrowser
   puppeteer --> heygen_com_hyperframes
   puppeteer --> runablehq_mini_browser
-  lexmount_moli --> web_scraping
-  web_scraping --> dgtlmoon_changedetection_io
-  web_scraping --> NopeCHALLC_nopecha_extension
-  web_scraping --> KnockOutEZ_wigolo
-  web_scraping --> MODSetter_SurfSense
-  web_scraping --> CloakHQ_CloakBrowser
-  web_scraping --> D4Vinci_Scrapling
-  web_scraping --> ScrapeGraphAI_Scrapegraph_ai
-  web_scraping --> browser_use_browser_use
-  web_scraping --> WebBreacher_WhatsMyName
-  web_scraping --> Panniantong_Agent_Reach
-  web_scraping --> trap_bytes_gourlex
-  web_scraping --> blacklanternsecurity_bbot
-  web_scraping --> hyperbrowserai_HyperAgent
-  web_scraping --> runablehq_mini_browser
-  web_scraping --> apify_fingerprint_suite
-  web_scraping --> browser_use_browser_harness
-  web_scraping --> AndyTheFactory_newspaper4k
-  web_scraping --> scraperai_scraperai
-  D4Vinci_Scrapling --> crawler
-  crawler --> ScrapeGraphAI_Scrapegraph_ai
-  crawler --> AndyTheFactory_newspaper4k
-  crawler --> scraperai_scraperai
   classDef repo fill:#1f6feb,color:#fff;
   classDef topic fill:#a371f7,color:#fff;
   classDef technology fill:#3fb950,color:#fff;
