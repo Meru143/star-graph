@@ -1,23 +1,25 @@
 graph TD
   subgraph llm_inference ["Llm Inference"]
+    drumih_turbo_fieldfare["drumih/turbo-fieldfare"]:::repo
     llm_inference["llm-inference"]:::topic
+    vllm["vllm"]:::topic
     z_lab_dflash["z-lab/dflash"]:::repo
     modelscope_FunASR["modelscope/FunASR"]:::repo
+    opensetlabs_openset_llm["opensetlabs/openset-llm"]:::repo
     sglang["sglang"]:::topic
-    gitleaks_gitleaks["gitleaks/gitleaks"]:::repo
-    patchy631_time_to_first_token["patchy631/time-to-first-token"]:::repo
-    AEON_7_Qwen3_6_27B_AEON_Ultimate_Uncensored_DFlash["AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash"]:::repo
     ARahim3_kaggle_tpu_lab["ARahim3/kaggle-tpu-lab"]:::repo
-    drumih_turbo_fieldfare["drumih/turbo-fieldfare"]:::repo
+    AEON_7_Qwen3_6_27B_AEON_Ultimate_Uncensored_DFlash["AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash"]:::repo
+    gitleaks_gitleaks["gitleaks/gitleaks"]:::repo
     raullenchai_Rapid_MLX["raullenchai/Rapid-MLX"]:::repo
-    vllm["vllm"]:::topic
+    patchy631_time_to_first_token["patchy631/time-to-first-token"]:::repo
   end
-  ARahim3_kaggle_tpu_lab --> llm_inference
-  ARahim3_kaggle_tpu_lab --> vllm
+  opensetlabs_openset_llm --> llm_inference
+  llm_inference --> ARahim3_kaggle_tpu_lab
   llm_inference --> patchy631_time_to_first_token
   llm_inference --> drumih_turbo_fieldfare
   llm_inference --> raullenchai_Rapid_MLX
   llm_inference --> gitleaks_gitleaks
+  ARahim3_kaggle_tpu_lab --> vllm
   vllm --> patchy631_time_to_first_token
   vllm --> AEON_7_Qwen3_6_27B_AEON_Ultimate_Uncensored_DFlash
   vllm --> modelscope_FunASR
