@@ -1,25 +1,28 @@
 graph TD
   subgraph security ["Security"]
+    vercel_labs_deepsec["vercel-labs/deepsec"]:::repo
+    nealbridges_VulnHunter["nealbridges/VulnHunter"]:::repo
+    affaan_m_ECC["affaan-m/ECC"]:::repo
+    Infisical_infisical["Infisical/infisical"]:::repo
+    blacklanternsecurity_bbot["blacklanternsecurity/bbot"]:::repo
+    trufflesecurity_trufflehog["trufflesecurity/trufflehog"]:::repo
+    aquasecurity_trivy["aquasecurity/trivy"]:::repo
+    data_privacy_stack_presidio["data-privacy-stack/presidio"]:::repo
+    1N3_Sn1per["1N3/Sn1per"]:::repo
     projectdiscovery_nuclei["projectdiscovery/nuclei"]:::repo
+    secrets_management["secrets-management"]:::topic
+    openai_codex_security["openai/codex-security"]:::repo
+    security_scanning["security-scanning"]:::topic
+    braedonsaunders_codeflow["braedonsaunders/codeflow"]:::repo
+    vulnerability_scanning["vulnerability-scanning"]:::topic
     NVIDIA_SkillSpector["NVIDIA/SkillSpector"]:::repo
     betterleaks_betterleaks["betterleaks/betterleaks"]:::repo
     docusealco_docuseal["docusealco/docuseal"]:::repo
-    sast["sast"]:::topic
-    affaan_m_ECC["affaan-m/ECC"]:::repo
-    openai_codex_security["openai/codex-security"]:::repo
-    trufflesecurity_trufflehog["trufflesecurity/trufflehog"]:::repo
-    braedonsaunders_codeflow["braedonsaunders/codeflow"]:::repo
     compliance["compliance"]:::use_case
-    blacklanternsecurity_bbot["blacklanternsecurity/bbot"]:::repo
-    data_privacy_stack_presidio["data-privacy-stack/presidio"]:::repo
-    vercel_labs_deepsec["vercel-labs/deepsec"]:::repo
-    security_scanning["security-scanning"]:::topic
-    nealbridges_VulnHunter["nealbridges/VulnHunter"]:::repo
-    1N3_Sn1per["1N3/Sn1per"]:::repo
-    aquasecurity_trivy["aquasecurity/trivy"]:::repo
-    vulnerability_scanning["vulnerability-scanning"]:::topic
-    secrets_management["secrets-management"]:::topic
+    sast["sast"]:::topic
   end
+  Infisical_infisical --> secrets_management
+  secrets_management --> betterleaks_betterleaks
   nealbridges_VulnHunter --> sast
   sast --> betterleaks_betterleaks
   openai_codex_security --> vulnerability_scanning
@@ -31,7 +34,6 @@ graph TD
   data_privacy_stack_presidio --> compliance
   braedonsaunders_codeflow --> security_scanning
   trufflesecurity_trufflehog --> compliance
-  betterleaks_betterleaks --> secrets_management
   blacklanternsecurity_bbot --> security_scanning
   vercel_labs_deepsec --> security_scanning
   affaan_m_ECC --> security_scanning
