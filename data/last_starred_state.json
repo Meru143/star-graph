@@ -1,5 +1,90 @@
 {
   "repos": {
+    "Belluxx/sharp-search": {
+      "hash": "71a37338f52a9f9b",
+      "starred_at": "",
+      "language": "Python"
+    },
+    "petergpt/cpp-3d-styles": {
+      "hash": "4ece1d75d6de57bd",
+      "starred_at": "",
+      "language": "C++"
+    },
+    "heardlabs/heard": {
+      "hash": "147186c12bad2c30",
+      "starred_at": "",
+      "language": "Python"
+    },
+    "gelenmedya/rustyfiles": {
+      "hash": "17f6b891e8bb523f",
+      "starred_at": "",
+      "language": "Rust"
+    },
+    "mksglu/context-mode": {
+      "hash": "abaa7b7bc25d4953",
+      "starred_at": "",
+      "language": "JavaScript"
+    },
+    "Clash-Projects/LastWave-Native": {
+      "hash": "583062a7beb6d8af",
+      "starred_at": "",
+      "language": "Kotlin"
+    },
+    "QwenLM/Qwen-SVG": {
+      "hash": "f7574af08ecda8bd",
+      "starred_at": "",
+      "language": null
+    },
+    "RitOnchain/awesome-free-ai-apis": {
+      "hash": "6c55c846715b11cd",
+      "starred_at": "",
+      "language": "Python"
+    },
+    "51bodila/all-uncensored-ai": {
+      "hash": "dd0430cfc8cdcee4",
+      "starred_at": "",
+      "language": "Python"
+    },
+    "tiann/iDroid": {
+      "hash": "d9d21aa8023b0a1f",
+      "starred_at": "",
+      "language": "C++"
+    },
+    "MrNeRF/awesome-3D-gaussian-splatting": {
+      "hash": "163f940bc17bd5cc",
+      "starred_at": "",
+      "language": "Python"
+    },
+    "playcanvas/supersplat": {
+      "hash": "000365ae40af0c0f",
+      "starred_at": "",
+      "language": "TypeScript"
+    },
+    "playcanvas/engine": {
+      "hash": "9ac4b1cd073a05a2",
+      "starred_at": "",
+      "language": "JavaScript"
+    },
+    "realiti4/claude-swap": {
+      "hash": "26b4b7a93c0a04f0",
+      "starred_at": "",
+      "language": "Python"
+    },
+    "WilliamLiu-1997/Gaussian-Splat-Lite": {
+      "hash": "c13333234d395f3f",
+      "starred_at": "",
+      "language": "JavaScript"
+    },
+    "phuryn/product-engineering": {
+      "hash": "776f9c7d7bd34282",
+      "starred_at": "",
+      "language": "Python"
+    },
+    "juice-shop/juice-shop": {
+      "hash": "9e40eba393ae82c9",
+      "starred_at": "",
+      "language": "TypeScript"
+    },
     "sepix0x/Bug-Bounty-Wordlist": {
       "hash": "32f67c2a5c5e0030",
       "starred_at": "",
@@ -36,7 +121,7 @@
       "language": "JavaScript"
     },
     "BetterDB-inc/monitor": {
-      "hash": "6fbcdee4af144b85",
+      "hash": "d42dd0b11ec1f19c",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -101,12 +186,12 @@
       "language": "Python"
     },
     "dexterchock/101movies": {
-      "hash": "1851ecfb715f9140",
+      "hash": "f4bdeb591cc099e2",
       "starred_at": "",
       "language": "TypeScript"
     },
     "microsoft/FreeHand": {
-      "hash": "0e9b9832ea0376ed",
+      "hash": "6d6f3ebdb0917457",
       "starred_at": "",
       "language": "Python"
     },
@@ -116,7 +201,7 @@
       "language": "Java"
     },
     "mxhm11cr/WSM": {
-      "hash": "e9e2b1a7c179334e",
+      "hash": "d932b8fbee229d5c",
       "starred_at": "",
       "language": "C++"
     },
@@ -126,7 +211,7 @@
       "language": "Python"
     },
     "wrong-nebula/sculta": {
-      "hash": "6ee2059f314e08c5",
+      "hash": "3baf91bf9414932e",
       "starred_at": "",
       "language": "Rust"
     },
@@ -211,12 +296,12 @@
       "language": "JavaScript"
     },
     "gokayfem/glsl-studies": {
-      "hash": "6f12ccb06621c4c7",
+      "hash": "a99b96643b5ff6b8",
       "starred_at": "",
       "language": "GLSL"
     },
     "fengyiqicoder/awesome-fable-5.2": {
-      "hash": "13817c987b8f0ce5",
+      "hash": "f4cb7e2f210dd653",
       "starred_at": "",
       "language": null
     },
@@ -231,9 +316,9 @@
       "language": "C#"
     },
     "google-gemini/demolab": {
-      "hash": "526fe405271fb587",
+      "hash": "b6e10d653b1d4866",
       "starred_at": "",
-      "language": null
+      "language": "JavaScript"
     },
     "fahniazz/claude-shorts-skills": {
       "hash": "5623110caf337edc",
@@ -261,7 +346,7 @@
       "language": "JavaScript"
     },
     "VUILabsAI/Luna-Translator": {
-      "hash": "b3fba64ccde55e07",
+      "hash": "b3597705a006485b",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -316,7 +401,7 @@
       "language": "Go"
     },
     "erkamyaman/rust-anything": {
-      "hash": "578f5d6f37664a43",
+      "hash": "b8fc02b255dfc7c9",
       "starred_at": "",
       "language": "Rust"
     },
@@ -356,7 +441,7 @@
       "language": "C"
     },
     "EL4CTEO/fast-anything": {
-      "hash": "079abadf84a04ff5",
+      "hash": "4ef0c2dba7f80bf1",
       "starred_at": "",
       "language": "Rust"
     },
@@ -426,7 +511,7 @@
       "language": "Python"
     },
     "tartini-ai/agent-traffic-analytics": {
-      "hash": "df3ac637f06f76fd",
+      "hash": "9c31606b6df34e4e",
       "starred_at": "",
       "language": "Python"
     },
@@ -476,14 +561,14 @@
       "language": "TypeScript"
     },
     "hyperionaidev/smolmaxxing": {
-      "hash": "b588d43c4d9139e3",
+      "hash": "e269e79da32375a9",
       "starred_at": "",
       "language": "C"
     },
     "openfilm/openfilm": {
-      "hash": "cbaed77fb7005831",
+      "hash": "eb561ba102313794",
       "starred_at": "",
-      "language": "TypeScript"
+      "language": "JavaScript"
     },
     "vercel-labs/ui": {
       "hash": "5a8f19b654bb5d64",
@@ -661,7 +746,7 @@
       "language": "C++"
     },
     "freemocap/freemocap": {
-      "hash": "df4da612088f21eb",
+      "hash": "8f6a243e084356bf",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -681,9 +766,9 @@
       "language": "C++"
     },
     "artemnovitckii/claude-animation-skills": {
-      "hash": "4c4af669c4d5003b",
+      "hash": "ba9cb1dd548ff578",
       "starred_at": "",
-      "language": "JavaScript"
+      "language": "HTML"
     },
     "librosa/librosa": {
       "hash": "74dab8c3477eb8d4",
@@ -816,7 +901,7 @@
       "language": null
     },
     "KnifeLemon/Filee": {
-      "hash": "aa7d10bd7e90c11f",
+      "hash": "3d838d187a52109b",
       "starred_at": "",
       "language": "C#"
     },
@@ -837,6 +922,11 @@
     },
     "nikopueringer/CorridorKey2.0": {
       "hash": "a4ee893c49d3f314",
+      "starred_at": "",
+      "language": "Python"
+    },
+    "debpalash/VoiceStudio": {
+      "hash": "50e32b748a51959b",
       "starred_at": "",
       "language": "Python"
     },
@@ -876,7 +966,7 @@
       "language": "Rust"
     },
     "t4t5/owly": {
-      "hash": "07a04098827fb528",
+      "hash": "8dba867a895cd583",
       "starred_at": "",
       "language": "Rust"
     },
@@ -894,6 +984,11 @@
       "hash": "aa13a0240206b252",
       "starred_at": "",
       "language": "Rust"
+    },
+    "blixvip/NullMotion": {
+      "hash": "f6327b03f2021bf4",
+      "starred_at": "",
+      "language": "HTML"
     },
     "alexgreensh/token-optimizer": {
       "hash": "9e549e8d618b9de2",
@@ -1121,7 +1216,7 @@
       "language": "TypeScript"
     },
     "MiniMax-AI/minimax-code": {
-      "hash": "a7dac28be51fd1a7",
+      "hash": "eaf9635a1316b3da",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -1315,10 +1410,10 @@
       "starred_at": "",
       "language": "TypeScript"
     },
-    "kaomei/stickman-video-director": {
-      "hash": "2891d27673b6d195",
+    "doorlessai/stickman-video-director": {
+      "hash": "04c8c8aa5119b138",
       "starred_at": "",
-      "language": "JavaScript"
+      "language": "Python"
     },
     "ARahim3/kaggle-tpu-lab": {
       "hash": "c6f25db5fc669291",
@@ -1451,12 +1546,12 @@
       "language": "Python"
     },
     "LilMGenius/paperthin": {
-      "hash": "86f9e74e97a0d03f",
+      "hash": "fee950d5267daa19",
       "starred_at": "",
       "language": "JavaScript"
     },
     "LodyAI/Lody": {
-      "hash": "dbd0236a1f7171c3",
+      "hash": "6c876f701335e8e6",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -1906,7 +2001,7 @@
       "language": "TypeScript"
     },
     "HKUDS/DeepTutor": {
-      "hash": "b39d541a51509485",
+      "hash": "31db15b6e344a64e",
       "starred_at": "",
       "language": "Python"
     },
@@ -2021,9 +2116,9 @@
       "language": "Swift"
     },
     "denoland/celld": {
-      "hash": "87adbc8908fa004b",
+      "hash": "96545787d445fc09",
       "starred_at": "",
-      "language": "Rust"
+      "language": null
     },
     "get-bb/bb": {
       "hash": "29a4f2808bcfd298",
@@ -2241,7 +2336,7 @@
       "language": "C++"
     },
     "Blueturboguy07/lunara": {
-      "hash": "ff7e91aea3adbfc7",
+      "hash": "4536d1162332acf8",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -2256,7 +2351,7 @@
       "language": "TypeScript"
     },
     "KKKKhazix/khazix-skills": {
-      "hash": "e111631e737a5c9d",
+      "hash": "957fcac5dfd5298f",
       "starred_at": "",
       "language": "Python"
     },
@@ -2281,9 +2376,9 @@
       "language": "Swift"
     },
     "vercel-labs/zerolang": {
-      "hash": "caa07ac0dbc02959",
+      "hash": "67aa9d85717ac3ee",
       "starred_at": "",
-      "language": "C"
+      "language": "TypeScript"
     },
     "vercel-labs/portless": {
       "hash": "2f9def9cd3c4ef6c",
@@ -2456,7 +2551,7 @@
       "language": "Python"
     },
     "topoteretes/cognee": {
-      "hash": "d1f7ee52b0945c13",
+      "hash": "e739e61bb27ffca2",
       "starred_at": "",
       "language": "Python"
     },
@@ -2726,7 +2821,7 @@
       "language": "JavaScript"
     },
     "cheaper-inference/OmniRoute": {
-      "hash": "5f4ffc36a24236cd",
+      "hash": "349819114359d6e3",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -2871,9 +2966,9 @@
       "language": "TypeScript"
     },
     "usememos/memos": {
-      "hash": "eeea57ba66f77350",
+      "hash": "2bb556fdf59ce46c",
       "starred_at": "",
-      "language": "TypeScript"
+      "language": "Go"
     },
     "ctxrs/ctx": {
       "hash": "75f5645f2cc28afd",
@@ -3056,7 +3151,7 @@
       "language": "Python"
     },
     "OpenMontageInc/OpenMontage": {
-      "hash": "8ace394208756598",
+      "hash": "0f1ae5a134675256",
       "starred_at": "",
       "language": "Python"
     },
@@ -3081,7 +3176,7 @@
       "language": "Go"
     },
     "AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash": {
-      "hash": "75763df0772801f0",
+      "hash": "89076aca816bc79a",
       "starred_at": "",
       "language": "Python"
     },
@@ -3341,7 +3436,7 @@
       "language": "Shell"
     },
     "aldinokemal/go-whatsapp-web-multidevice": {
-      "hash": "ff01efbf87c38741",
+      "hash": "2c6517e4a4e0b5d6",
       "starred_at": "",
       "language": "Go"
     },
@@ -3381,7 +3476,7 @@
       "language": "TypeScript"
     },
     "mvanhorn/last30days-skill": {
-      "hash": "88a4a7f21f020397",
+      "hash": "38f59a5d94fc1e99",
       "starred_at": "",
       "language": "Python"
     },
@@ -3406,7 +3501,7 @@
       "language": "Rust"
     },
     "docmd-io/docmd": {
-      "hash": "463d7cbfb6051f94",
+      "hash": "aa377232d7a885b4",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -3486,7 +3581,7 @@
       "language": "Go"
     },
     "betterleaks/betterleaks": {
-      "hash": "565bf44ebdf8d09a",
+      "hash": "7e4ab3d4b0b2c34c",
       "starred_at": "",
       "language": "Go"
     },
@@ -3836,7 +3931,7 @@
       "language": "TypeScript"
     },
     "TauricResearch/TradingAgents": {
-      "hash": "018c86bffc036476",
+      "hash": "203cb9bcccac47fc",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -3846,7 +3941,7 @@
       "language": "Rust"
     },
     "MervinPraison/PraisonAI": {
-      "hash": "d38e54a462b39d99",
+      "hash": "36a40fbd20f82efe",
       "starred_at": "",
       "language": "Python"
     },
@@ -3876,7 +3971,7 @@
       "language": "Python"
     },
     "CodebuffAI/freebuff": {
-      "hash": "85ff967fbbb96eb6",
+      "hash": "20c64187ee56034d",
       "starred_at": "",
       "language": "TypeScript"
     },
@@ -4011,7 +4106,7 @@
       "language": "Rust"
     },
     "browser-use/browser-harness": {
-      "hash": "495d1deb893eba8a",
+      "hash": "e762ccf610d9beed",
       "starred_at": "",
       "language": "Python"
     },
@@ -4106,7 +4201,7 @@
       "language": "Python"
     },
     "career-ops-hq/career-ops": {
-      "hash": "ab464ec8c2da5ea0",
+      "hash": "86a3ebfdfd3bd009",
       "starred_at": "",
       "language": "JavaScript"
     },
@@ -4116,9 +4211,9 @@
       "language": "Python"
     },
     "Natively-AI-assistant/natively-cluely-ai-assistant": {
-      "hash": "447be31df6cb501d",
+      "hash": "b699cd980d2f1543",
       "starred_at": "",
-      "language": "JavaScript"
+      "language": "TypeScript"
     },
     "agentscope-ai/agentscope": {
       "hash": "0555491783051963",
@@ -4256,9 +4351,9 @@
       "language": "Shell"
     },
     "anomalyco/opencode": {
-      "hash": "5cead560e41624da",
+      "hash": "de04fdfec9274dc9",
       "starred_at": "",
-      "language": "TypeScript"
+      "language": "Rust"
     },
     "code-yeongyu/oh-my-openagent": {
       "hash": "521c098a5deac723",
@@ -4396,7 +4491,7 @@
       "language": null
     },
     "browser-use/browser-use": {
-      "hash": "bee33799ae3db959",
+      "hash": "f388d067379ab138",
       "starred_at": "",
       "language": "Python"
     },
@@ -4416,8 +4511,8 @@
       "language": "JavaScript"
     }
   },
-  "updated_at": "2026-12-07T18:15:40Z",
-  "total_repos": 883,
-  "total_nodes": 4196,
-  "total_edges": 7889
+  "updated_at": "2026-12-15T00:17:24Z",
+  "total_repos": 902,
+  "total_nodes": 4305,
+  "total_edges": 8131
 }
